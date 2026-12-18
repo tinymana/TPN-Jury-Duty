@@ -1,0 +1,206 @@
+# Petty Claims. Every one of these is made up for the show, and the screen says so. docs/WRITING.md shows how to add one.
+
+= The Last Slice | petty
+caption: Two Roommates v. One Pizza Box
+exhibit: Exhibit A | One pizza box | One slice. One bite out of it. | pizza
+guilty: He owes her a pizza
+innocent: A bite is not a theft
+verdict: guilty
+sentence: One whole pizza, her toppings. He watches.
+[dry] Two roommates. One pizza. They ordered it together, they paid for it together, and at eleven at night there was one slice left.
+[plain] She went to bed. She says she had plans for that slice. Morning plans.
+* exhibit
+[stern screen] At seven a.m. she opened the box. The slice was there. And there was a bite out of it.
+[disbelief] Not gone. Bitten. And put back!
+[dry] He says he was hungry, he had one bite, and then his conscience kicked in. He'd like credit for the part he didn't eat.
+--- verdict
+[stern] If you steal a slice, you're a thief. I've met thieves. Some of them had nice manners.
+[disbelief] But you bit it and you put it back. You ruined it, and then you made her find it. That's not hunger. That's a message!
+[grand gavel] Guilty. You don't get partial credit for partial pizza.
+
+= The Reclining Seat | petty
+caption: The Knees v. Seat 14C
+exhibit: Exhibit A | One airline seat | Reclines two inches. Two inches that start wars. | seat
+guilty: Sit up straight
+innocent: It's got a button for a reason
+verdict: innocent
+sentence: Both sides apologize to the person in the middle seat.
+[plain] Four-hour flight. The man in row fourteen pushed the button, and his seat went back.
+[dry screen] The man in row fifteen has knees. He brought them with him.
+* exhibit
+[stern] Fifteen says you don't lean back into another human being. Fourteen says he paid for the seat, the seat has a button, and the button does one thing.
+[disbelief] Fifteen then put both knees in the seat and held them there. For Ohio. All of Ohio!
+--- verdict
+[dry] I've heard both sides. I disliked both sides.
+[plain] The seat goes back. The airline built it that way, and then they sold the space behind it to somebody with legs. They did this to you. Both of you.
+[stern gavel] Innocent. Your fight's with the airline, and I'd pay to watch it.
+
+= The Thermostat | petty
+caption: Sixty-Eight Degrees v. Seventy-Four Degrees
+exhibit: Exhibit A | One thermostat | Found at 74. Under a sticky note that says 68. | thermo
+guilty: Put it back to 68
+innocent: She was cold
+verdict: innocent
+sentence: One sweater each. Issued by the court.
+[dry] Married nineteen years. They've survived two floods and his mother. And they're in my court over six degrees.
+[plain] He keeps the house at sixty-eight. He wrote it on a sticky note. He laminated the sticky note.
+* exhibit
+[plain] She turns it up when he leaves for work, and she turns it back down before he gets home. For three years. He found out from the gas bill.
+[whisper] He says it's not the heat. It's the deception.
+--- verdict
+[plain] Let me tell you what I see. I see a woman who was cold for three years and ran a covert operation so she wouldn't hurt your feelings.
+[tender] That's not deception. That's nineteen years of marriage.
+[stern gavel] Innocent. And who laminates a sticky note? It's sticky. That's the whole point of it!
+
+= The Shopping Cart | petty
+caption: The Parking Lot v. A Man in a Hurry
+exhibit: Exhibit A | One shopping cart | Abandoned eleven steps from the cart return. | cart
+guilty: Put it back
+innocent: That's somebody's job
+verdict: guilty
+sentence: Twenty carts. Returned by hand. In the rain.
+[stern] He finished his shopping. He put his bags in the car. And he left the cart in the next parking space.
+* exhibit
+[disbelief screen] The cart return was eleven steps away. We counted!
+[dry] He says the store pays somebody to collect the carts. He says he's creating jobs.
+[plain] By that logic, so does an arsonist.
+--- verdict
+[plain] Nobody makes you put the cart back. There's no fine. There's no guard. Nobody's ever going to know.
+[grave] That's why it matters. It's the only test of character they give you for free, and you flunked it next to a minivan.
+[grand gavel] Guilty. Eleven steps!
+
+= The Group Dinner | petty
+caption: One Side Salad v. Six Steaks
+exhibit: Exhibit A | One dinner check | Split seven ways. Ordered six. | check
+guilty: Pay for what you ate
+innocent: Even split, always
+verdict: guilty
+sentence: They buy her lunch. She orders the steak.
+[plain] Seven friends go to dinner. Six of them get the steak, two bottles of wine and a tower of seafood.
+[dry] The seventh had a side salad and a water. With a lemon. The lemon was free.
+* exhibit
+[plain screen] The check comes, and somebody says the five worst words in the English language. Let's just split it evenly.
+[disbelief] Ninety-one dollars! For lettuce!
+[dry] The friends say that's how they always do it. She says she'd noticed.
+--- verdict
+[stern] Now, an even split's a fine thing among equals. You all had steak? Split it. God bless you.
+[plain] But when one person at the table has a salad, she's on a diet or she's on a budget. And it's not your business which. You look at the check, you look at the lettuce, and you do the arithmetic.
+[stern gavel] Guilty. All six of you. I've seen raccoons divide things more fairly.
+
+= The Speakerphone | petty
+caption: A Waiting Room v. One Loud Nephew
+exhibit: Exhibit A | One phone call | Volume: all of it. Duration: yes. | phone
+guilty: Take it outside
+innocent: It's a free country
+verdict: guilty
+sentence: He listens to his own voicemail. All of it. On speaker.
+[dry] A waiting room. Nine people. Eight of them are quiet, and one of them's on speakerphone.
+* exhibit
+[plain] We learned about the rash. We learned about the rash's history. We learned what Brenda thinks about the rash.
+[disbelief screen] Somebody asked him to turn it down, and he said, and I quote the file, I'm on the phone.
+[dry] Yes. We'd gathered that!
+--- verdict
+[plain] The telephone had one job. You held it to your head, and you were the only one who suffered.
+[stern] A hundred and fifty years of work by brilliant people, so we wouldn't have to hear the other half. And you pushed a button and gave it to the room.
+[grand gavel] Guilty. And tell Brenda she's wrong about the cream.
+
+= The Borrowed Book | petty
+caption: One Lender v. Four Years
+exhibit: Exhibit A | One paperback | Returned with a water ring and a coupon as a bookmark. | book
+guilty: He owes a new book
+innocent: At least it came back
+verdict: guilty
+sentence: One new copy. And he has to finish it.
+[plain] She lent her brother a book. She told him it was her favorite. She told him to take his time.
+[dry screen] He took four years.
+* exhibit
+[plain] It came home with a ring on the cover, sand in the spine, and a coupon holding the place at page thirty-one.
+[disbelief] Page thirty-one! He had it four years, he took it to the beach, and he read thirty-one pages of it!
+--- verdict
+[plain] I could forgive the ring. Books get lived in. I've got one with soup on it, and I think it's better for the soup.
+[tender] But when somebody hands you their favorite book, they're telling you something about themselves. And you stopped on page thirty-one.
+[stern gavel] Guilty. You don't owe her a book. You owe her the other three hundred pages.
+
+= The Leaf Blower | petty
+caption: Sunday Morning v. The Neighbor
+exhibit: Exhibit A | One leaf blower | Started at 7:02. On a Sunday. In June. | blower
+guilty: Noon or never
+innocent: Leaves don't keep hours
+verdict: guilty
+sentence: A rake. Just a rake. For a year.
+[dry] Seven oh two on a Sunday morning. The birds are up. Nobody else is.
+* exhibit
+[stern screen] And he starts the leaf blower. In June. There aren't any leaves in June! He's blowing grass from his side to the other side!
+[plain] The neighbors asked him, kindly, could it wait until nine. He said he likes to get it done.
+[dry] Get what done? It's wind. You're making wind.
+--- verdict
+[plain] I've looked into this machine. It doesn't pick anything up. It takes a thing that's here and puts it there, and it does it at the volume of a small aircraft.
+[stern] That's not yard work. That's an argument with nature, and you're holding it under my window.
+[grand gavel] Guilty! And I don't even live there.
+
+= The Dog's Birthday | petty
+caption: One Office v. One Dog's Birthday Party
+exhibit: Exhibit A | One invitation | Please bring a gift. The guest of honor is four. And a beagle. | party
+guilty: No gifts for dogs
+innocent: It's the dog's day
+verdict: innocent
+sentence: The complaining party brings a tennis ball. And an apology.
+[plain] A woman threw her dog a birthday party. She invited the whole office. There was a theme.
+* exhibit
+[dry screen] The invitation says, please bring a gift. One of her coworkers objects. He says he's not buying a present for a beagle.
+[plain] He went anyway. He ate two plates of food. He left before the cake, and he told people on Monday that it was sad.
+--- verdict
+[stern] Let's be clear about who's on trial. She made a party. She made a cake a dog could eat. She was happy, and she wanted company.
+[disbelief] And you ate her food and called it sad?
+[tender] Do you know how hard it is to get a room full of people to be glad about the same thing? She did it with a beagle.
+[grand gavel] Innocent! Buy the dog a ball.
+
+= The Armrest | petty
+caption: Two Elbows v. One Armrest
+exhibit: Exhibit A | One movie theater armrest | Width: one elbow. Claimants: two. | seat
+guilty: The elbow has to move
+innocent: First come, first served
+verdict: innocent
+sentence: One elbow in front, one elbow behind. Like civilized people.
+[dry] A movie theater. Two strangers. One armrest between them.
+[plain] He got there first, and he put his elbow on it. She got there second, and she put her elbow against his. She says she was making a point.
+* exhibit
+[disbelief screen] They stayed like that for two hours and eleven minutes. Neither one of them can tell me how the movie ended!
+--- verdict
+[plain] The law's had a lot to say about who owns a thing two people want at once. Mostly it comes down to who was holding it.
+[dry] He was holding it.
+[stern gavel] Innocent. But I want it on the record that you both paid fourteen dollars to have an arm-wrestling match in the dark.
+
+= The Reply All | petty
+caption: Two Hundred Inboxes v. One Thank You
+exhibit: Exhibit A | One email | Sent to 214 people. It says: Thanks! | mail
+guilty: Step away from the keyboard
+innocent: It's called manners
+verdict: guilty
+sentence: He writes 214 thank-you notes. By hand. Privately.
+[plain] The boss wrote to the whole company. Two hundred and fourteen people. It was about the parking lot.
+* exhibit
+[stern screen] And one man hit reply all, and he wrote, thanks.
+[dry] Then somebody replied to all, asking people not to reply to all. And then forty people agreed with him. To all!
+[disbelief] A hospital could've run on the electricity.
+--- verdict
+[plain] Gratitude's a beautiful thing. You feel it in here. You say it to a person, quietly, and they carry it around all day.
+[stern] You sent yours to a parking lot.
+[grand gavel] Guilty. And so are the forty. You know who you are. Everybody knows who you are. You told everybody!
+
+= The Frozen Burrito | petty
+caption: One Employee v. The Office Freezer
+exhibit: Exhibit A | One empty wrapper | Labeled PROPERTY OF GARY. Gary is fictional. Gary is furious. | burrito
+guilty: Confess to Gary
+innocent: The freezer is a commons
+verdict: guilty
+sentence: A box of twelve burritos. Each one signed.
+[plain] Gary had a burrito. It was in the office freezer, it had his name on it, and it had his name on it twice.
+* exhibit
+[dry screen] On Thursday it was gone. The wrapper was in the trash. Somebody had folded it, so it wouldn't show.
+[stern] The accused says the freezer's a shared space. He says labels are more of a suggestion.
+--- verdict
+[plain] You folded the wrapper.
+[whisper lean] An innocent man doesn't fold the wrapper.
+[stern] You can tell me the freezer belongs to everybody. You can tell me you didn't see the name. But your hands knew. Your hands were hiding the evidence while your mouth was still full.
+[grand gavel] Guilty! Justice for Gary!

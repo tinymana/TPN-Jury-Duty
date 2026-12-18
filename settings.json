@@ -1,0 +1,9 @@
+{
+  "block_minutes": 28,
+  "captions": false,
+  "speed": 1.0,
+  "viewers": "auto",
+  "vote_seconds": 45,
+  "reply_seconds": 75,
+  "daily_usd": 0.5
+}

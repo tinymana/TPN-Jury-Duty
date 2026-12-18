@@ -1,0 +1,28 @@
+@font-face { font-family: Besley; font-weight: 600; src: url(fonts/besley-latin-600-normal.woff2) format("woff2") }
+@font-face { font-family: Besley; font-weight: 900; src: url(fonts/besley-latin-900-normal.woff2) format("woff2") }
+@font-face { font-family: "Public Sans"; font-weight: 600; src: url(fonts/public-sans-latin-600-normal.woff2) format("woff2") }
+@font-face { font-family: "Public Sans"; font-weight: 800; src: url(fonts/public-sans-latin-800-normal.woff2) format("woff2") }
+* { box-sizing: border-box; margin: 0 }
+html, body { height: 100%; background: #0a0604; overflow: hidden; color: #fbeed2; font-family: "Public Sans", sans-serif; font-weight: 600 }
+body { display: grid; place-items: center }
+#tv { position: relative; width: min(100vw, 177.78vh); aspect-ratio: 16/9; overflow: hidden; container-type: size; background: #150a05 }
+#c, #fx { position: absolute; inset: 0; width: 100%; height: 100% }
+#lab { position: absolute; left: 2.2%; top: 3.4%; background: #dba63f; color: #2b1a10; font-size: 1.35cqw; font-weight: 800; letter-spacing: .04em; padding: .34em .8em; border-radius: .4cqw; transition: opacity .3s; box-shadow: 0 .2cqw .6cqw #0006 }
+#lab.real { background: #b3202f; color: #fff6e6 } #lab.fic { background: #f3e4c3 }
+#plate { position: absolute; left: 2.2%; bottom: 7.2%; transition: opacity .35s; width: max-content; max-width: 62%; background: #2a1409f2; border-left: .55cqw solid #dba63f; border-radius: 0 .5cqw .5cqw 0; padding: .55cqw 1.3cqw .65cqw 1cqw }
+#plate b { display: block; font: 900 2.1cqw/1.2 Besley, serif } #plate span { display: block; color: #f0d79b; font-size: 1.3cqw; font-weight: 800; letter-spacing: .03em; white-space: pre; margin-top: .1em } #plate span:empty { display: none }
+.caps #plate { top: 8.4%; bottom: auto; max-width: 40% } .caps #plate b { font-size: 1.6cqw }
+#l3 { position: absolute; left: 2.2%; bottom: 3.4%; opacity: 0 } .caps #l3 { bottom: 23% }
+#l3 b { display: block; width: max-content; background: #8d1c2c; color: #fff6e6; padding: .10em .55em .14em; font: 900 3.5cqw/1.15 Besley, serif; border: .28cqw solid #dba63f; border-radius: .6cqw }
+#l3 span { display: block; width: max-content; background: #f3e4c3; color: #2b1a10; padding: .42em 1em .4em; font-size: 1.7cqw; font-weight: 800; margin: -.2cqw 0 0 1.2cqw; border-radius: 0 0 .5cqw .5cqw; position: relative; z-index: -1 }
+#notes { position: absolute; right: 2.2%; top: 3.4%; display: grid; gap: .5cqw; justify-items: end } #notes p { background: #f3e4c3; color: #2b1a10; font-size: 1.5cqw; padding: .4em .8em; border-radius: .4cqw; box-shadow: 0 .2cqw .6cqw #0008; max-width: 34cqw } #notes b { font-weight: 800; color: #8d1c2c }
+#small { position: absolute; left: 2.2%; bottom: 2.6% } #small span { font-size: 1.35cqw; background: #1b0c05cc; padding: .3em .8em; border-radius: .4cqw }
+#bug { position: absolute; right: 2%; bottom: 2.6%; width: 10%; filter: drop-shadow(0 .2cqw .5cqw #000a); transition: opacity .3s }
+#sample { position: absolute; right: 2.4%; top: 3.4%; font-size: 1.4cqw; background: #1b0c05cc; padding: .25em .7em; border-radius: .4cqw } [hidden] { display: none !important }
+#cap { position: absolute; left: 13%; right: 14%; bottom: 8%; text-align: center; font-size: 2.3cqw; line-height: 1.4; text-wrap: balance }
+#cap span { background: #0e0603e6; padding: .10em .5em .14em; box-decoration-break: clone; -webkit-box-decoration-break: clone }
+#load { position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 2cqw; background: radial-gradient(circle at 50% 42%, #2a3c68, #0a1020 72%); transition: opacity .6s; z-index: 5; text-align: center; padding: 4% }
+#load img { width: 46cqw } #load p { font: 600 2.4cqw Besley, serif }
+#ui { position: absolute; left: 50%; bottom: 3%; transform: translateX(-50%); display: flex; gap: .7rem; z-index: 6; transition: opacity .4s } #ui.idle { opacity: 0 } #ui:focus-within { opacity: 1 } .obs #ui { display: none }
+#ui button { font: 800 1rem "Public Sans", sans-serif; color: #2b1a10; background: #dba63f; border: 0; border-radius: 8px; padding: .55rem 1rem; min-height: 44px; cursor: pointer } #ui button:hover { background: #f0c469 } #ui button:focus-visible { outline: 3px solid #fff; outline-offset: 2px } #ui button[aria-pressed=false] { opacity: .75 }
+@media (max-width: 640px) { #ui button { padding: .5rem .6rem; font-size: .85rem } }

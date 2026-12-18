@@ -1,0 +1,129 @@
+# Am I Guilty? Confessions made up for the show, and the screen says so.
+
+= I Faked an Allergy | confess
+caption: In the Matter of the Mushrooms
+exhibit: Statement | I told my mother-in-law I'm allergic to mushrooms. I'm not. I just don't like hers. That was eleven years ago. | Written for the show | mushroom
+guilty: Guilty. Come clean
+innocent: Innocent. Keep the peace
+verdict: innocent
+sentence: Learn to like one mushroom. Quietly.
+[plain] This one's a confession. Somebody told his mother-in-law he's allergic to mushrooms, because he didn't want to say he didn't like her stroganoff.
+* exhibit
+[dry screen] That was eleven years ago. She's checked every label since. She called ahead to a wedding!
+[whisper] She carries a pen. An actual emergency pen. For him.
+--- verdict
+[plain] By the letter of the thing, it's a lie, and it's been to eleven Thanksgivings.
+[tender] But a woman's been guarding your life for eleven years with a ballpoint list and her whole heart. You tell her now, and what does she get? She gets to find out she was standing watch over nothing.
+[dry gavel] Innocent. Take it to your grave. And if you ever order mushrooms in front of her, I'll reopen the case myself.
+
+= I Read the Ending | confess
+caption: In the Matter of Page 412
+exhibit: Statement | I always read the last page of a book first. My wife says I'm a monster. | Written for the show | book
+guilty: Guilty. Monster
+innocent: Innocent. It's his book
+verdict: innocent
+sentence: He may read the end. He may not read it aloud.
+[plain] He reads the last page first. Every book. His wife found out, and she's called it, let me find it, an act of violence.
+* exhibit
+[dry] He says he can't relax until he knows who lives.
+[plain screen] She says that's called a story. Not knowing is the product!
+--- verdict
+[plain] I expected to hate this man. I had a speech ready.
+[tender] But some people have had enough surprises. They'd like to know the dog's all right before they get attached to the dog. I can't call that a crime.
+[stern gavel] Innocent! Now, did you tell her how hers ends? You did, didn't you? I can see it on your face. Get out of my courtroom.
+
+= I Blamed the Dog | confess
+caption: In the Matter of the Sofa
+exhibit: Statement | I spilled red wine on the sofa and told my husband the dog did it. The dog doesn't drink. | Written for the show | dog
+guilty: Guilty. Free the dog
+innocent: Innocent. The dog's fine
+verdict: guilty
+sentence: A formal apology. To the dog. With cheese.
+[dry] Red wine. White sofa. She told her husband the dog did it.
+* exhibit
+[disbelief screen] The dog! With what? A glass?
+[plain] And the husband believed her. He put the dog outside, and the dog sat by the door and looked in.
+--- verdict
+[stern] You could've said you spilled it. People spill things. That's what floors are for.
+[grave] But you looked around the room for somebody who couldn't talk, and you handed him the blame. I've seen grown men do that in good suits.
+[grand gavel] Guilty! And the dog's still glad to see you. That's the sentence. You have to live with that.
+
+= I Never Learned His Name | confess
+caption: In the Matter of Hey, Buddy
+exhibit: Statement | My neighbor and I have talked every day for six years. I don't know his name. It's too late to ask. | Written for the show | fence
+guilty: Guilty. Ask the man
+innocent: Innocent. We've all done it
+verdict: guilty
+sentence: Walk over there. Say: I'm an idiot. What's your name?
+[plain] Six years. Every morning. They've talked about the weather, his knees, his divorce.
+* exhibit
+[dry screen] She calls him buddy. She's missed the window to ask, and the window closed in the first week.
+[whisper] He calls her neighbor. I think he's got the same problem.
+--- verdict
+[plain] You know about the man's divorce. You held his ladder. You're friends, whether you filed the paperwork or not.
+[tender] And one day you'll need to tell somebody something about him, and it'll matter, and you'll have to say buddy.
+[stern gavel] Guilty. Go and ask him. He'll laugh for about a minute, and then you'll know his name. It's a good trade.
+
+= I Took the Good Towels | confess
+caption: In the Matter of the Hotel Towels
+exhibit: Statement | I've taken one towel from every hotel I've ever stayed in. I have forty. | Written for the show | towel
+guilty: Guilty. It's theft
+innocent: Innocent. It's a souvenir
+verdict: guilty
+sentence: Forty towels, washed and donated to an animal shelter.
+[plain] One towel. Every hotel. She says everybody does it.
+* exhibit
+[disbelief screen] She has forty! She's got a closet. She's got them by region!
+[dry] She says they build it into the price.
+--- verdict
+[stern] They build the soap into the price. They build the little shampoo into the price. I've got a drawer of little shampoos, and I'm not ashamed of it.
+[plain] The towel goes back on the rack. You know how I know? There's a rack.
+[grand gavel] Guilty. And there's a shelter somewhere with forty wet dogs who could use a good towel. See? It worked out for everybody.
+
+= I Pretended Not to See Him | confess
+caption: In the Matter of Aisle Seven
+exhibit: Statement | I saw an old friend at the store and hid behind the cereal until he left. | Written for the show | cereal
+guilty: Guilty. Say hello
+innocent: Innocent. It was a long day
+verdict: innocent
+sentence: Call him. By Sunday.
+[plain] He saw somebody he used to know. In the grocery store. And he stepped behind a tower of cereal and stayed there.
+* exhibit
+[dry screen] Four minutes. He says he read the whole box. He can tell you about riboflavin.
+[tender] He says it wasn't the friend. He was tired, he hadn't shaved, and he didn't want to be asked how he's doing.
+--- verdict
+[dry] Well. I had a joke about marshmallows here.
+[tender] Some days you haven't got it in you to say fine. That's not a crime. That's a Tuesday.
+[plain gavel] Innocent. But you came here and told me about it, so it's been on your mind. Call him. You don't have to be fine. You just have to pick up the phone.
+
+= I Let Them Win | confess
+caption: In the Matter of the Checkers Game
+exhibit: Statement | I've been letting my grandson beat me at checkers. He's started giving me advice. | Written for the show | checkers
+guilty: Guilty. Beat that child
+innocent: Innocent. Let him have it
+verdict: guilty
+sentence: One honest game. Winner explains it kindly.
+[plain] A grandfather throws the game. Every time. The boy's seven, he's undefeated, and he's become unbearable.
+* exhibit
+[disbelief screen] He told his grandfather to see the whole board! He's seven!
+[dry] The grandfather says he doesn't have the heart to stop now.
+--- verdict
+[plain] I understand it. You like his face when he wins. I'd throw a game for that face.
+[stern] But he thinks he's a genius, and he's going to say so to somebody his own size. You're not building his confidence. You're building a hill, and you're putting him on it.
+[tender gavel] Guilty. Beat him once, fair and square, and then show him how you did it. That's the game he'll remember.
+
+= I Re-Gifted the Candle | confess
+caption: In the Matter of the Candle
+exhibit: Statement | I gave my aunt a candle. She's the one who gave it to me. She said: I love this one. | Written for the show | candle
+guilty: Guilty. Pay attention
+innocent: Innocent. It went home
+verdict: innocent
+sentence: Nobody buys anybody a candle for two years.
+[plain] She was given a candle. She put it in a closet. A year later she needed a gift in a hurry, and she found a candle.
+* exhibit
+[disbelief screen] She gave it back to the woman who gave it to her!
+[whisper] And the aunt looked at it, and she said, oh, I love this one.
+--- verdict
+[dry] I've thought about this for longer than it deserves.
+[plain] Nobody lost anything. The aunt's got a candle she likes. You've got a closet with a space in it. And that candle's had a nicer year than I have.
+[plain gavel] Innocent. She knew, by the way. She absolutely knew. And she was kind about it. Remember that, when it's your turn.

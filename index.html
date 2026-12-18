@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jury Duty with Judge Grudge</title><meta name="description" content="A puppet judge hears your petty disputes live, and the chat votes. Real disputes. Questionable verdicts. Zero legal authority.">
+<meta property="og:title" content="Jury Duty with Judge Grudge"><meta property="og:description" content="Real disputes. Questionable verdicts. Zero legal authority."><meta property="og:image" content="https://tinymana.github.io/TPN-Jury-Duty/site/share.jpg"><meta name="theme-color" content="#1b0c05">
+<link rel="icon" href="site/icon.png"><link rel="preload" as="font" type="font/woff2" href="studio/fonts/besley-latin-900-normal.woff2" crossorigin><link rel="preload" as="image" href="site/bench.webp"><link rel="stylesheet" href="site/site.css">
+</head>
+<body>
+<a class="skip" href="#case">Skip to the case</a>
+<header><a class="logo" href="./"><img src="studio/assets/logo.webp" width="1200" height="800" alt="Jury Duty with Judge Grudge"></a>
+  <nav aria-label="Sections"><a href="#case">Vote on a case</a><a href="#file">File your own</a><a href="#docket">What’s on</a><a href="#sources">The real cases</a></nav>
+  <label class="sw"><span class="sr">Other TPN channels</span><select id="channels"><option value="">TPN channels</option></select></label></header>
+<main>
+  <section id="hero"><img src="site/bench.webp" width="1672" height="941" alt="Judge Grudge, an old puppet judge with wild white hair, glaring over a stack of case files">
+    <div><h1>Real disputes. Questionable verdicts. Zero legal authority.</h1><p>Tell a puppet judge what happened. He asks you about it, the chat votes, and he does what he likes.</p>
+      <p class="row"><a class="btn" href="https://www.youtube.com/@watchtpn/live">Watch on YouTube</a><a class="btn line" href="studio/?demo">See a sample show</a></p></div></section>
+
+  <section id="case"><img src="site/evidence.webp" width="1200" height="675" alt="The judge studying a half-eaten slice of pizza through a magnifying glass">
+    <div id="paper"><p class="top"><span id="no">Petty Claims</span><span>Fiction, written for the show</span></p><h2 id="cap">You’re the jury</h2><div id="story"></div>
+      <div id="votes"><button id="g"><b>Guilty</b><span></span></button><button id="i"><b>Innocent</b><span></span></button></div>
+      <div id="ruling" role="status"></div><button id="next" class="btn" hidden>Next case</button></div></section>
+
+  <section id="file"><div><h2>Bring him your own</h2><p>When Jury Duty’s on, open the YouTube chat and type:</p>
+      <dl><dt>!case</dt><dd>Then what happened, in a sentence or two. “My roommate eats my ice cream out of the tub.”</dd><dt>!reply</dt><dd>When he asks you something. Only you can answer for your own case.</dd><dt>!guilty <i>or</i> !innocent</dt><dd>To vote. One vote each, and you can change your mind until he bangs the gavel.</dd><dt>!queue</dt><dd>To see your place in line.</dd></dl>
+      <p>Leave names out of it. If you forget, the clerk takes out names, places and workplaces before he reads a word. Keep it small and silly. Anything serious gets turned away, because it deserves a real person.</p></div>
+    <img src="site/order.webp" width="1200" height="675" loading="lazy" alt="Judge Grudge shouting with his gavel raised while papers fly"></section>
+
+  <section id="docket"><h2>On the docket</h2><div class="cols"><div><h3>In the courtroom</h3><dl><dt>Chat Court</dt><dd>A viewer’s dispute, heard live.</dd><dt>Petty Claims</dt><dd>The thermostat. The armrest. The last slice.</dd><dt>You Be the Jury</dt><dd>A case that really happened. Vote first, then find out what the court said.</dd><dt>Am I Guilty?</dt><dd>Somebody confesses. You decide how bad it is.</dd><dt>Overruled!</dt><dd>What he shouts when the jury gets it wrong.</dd></dl></div>
+      <div><h3>In the Judge’s Lounge</h3><dl><dt>Weird Laws</dt><dd>Strange ones that are really on the books, with a source for each.</dd><dt>Legal Briefs</dt><dd>What the words mean, in plain English.</dd><dt>Letters</dt><dd>Written for the show, and he answers them anyway.</dd><dt>Tall Tales</dt><dd>His career. None of it happened.</dd></dl></div></div></section>
+
+  <section id="sources"><h2>The real cases and the real laws</h2><p>When he says a case or a law is real, it is. Here’s where each one comes from.</p><ul id="list"></ul></section>
+
+  <section id="fine"><h2>The fine print</h2><p>Jury Duty is comedy with a puppet. Judge Grudge isn’t a judge, and nobody here is your lawyer. His verdicts have no legal force. Nothing on the show is legal advice. If you’ve got a real legal problem, talk to a lawyer or your local legal aid office.</p>
+    <p>Made-up cases say “fiction” on the screen the whole time they’re on. A case marked as a viewer’s came from a viewer.</p>
+    <p>When you file a case, the first name on your YouTube account and your words are kept on the computer that runs the show. They’re wiped a day after your case is done. He may use that first name on the air. Your words also go to the services that help write his lines and record his voice, Anthropic and ElevenLabs. What airs on the stream stays on YouTube.</p></section>
+</main>
+<footer><p>A <a href="https://www.thepuppet.network">Puppet Network</a> show by Tiny Mana Studios.</p></footer>
+<script src="site/site.js" type="module"></script>
+</body>
+</html>

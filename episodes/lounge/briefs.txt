@@ -1,0 +1,70 @@
+# Legal Briefs. General education about how courts work in the United States. Never advice about anybody's own situation.
+
+= How Sure Do You Have to Be? | brief
+where: How much proof it takes
+source: Cornell Legal Information Institute, burden of proof | https://www.law.cornell.edu/wex/burden_of_proof
+exhibit: Two different questions | Criminal: beyond a reasonable doubt. Civil: more likely than not. | Same courthouse | scale
+[plain] People ask me how somebody can be found not guilty in one court, and then lose in another court, over the same thing. It makes them furious. Sit down.
+[plain] It's because they're asking two different questions.
+* exhibit
+[stern screen] In a criminal case, the government has to prove it beyond a reasonable doubt. It's the highest bar we've got, because they can take your freedom.
+[plain screen] In most civil cases, where it's two people fighting about money, you only have to show it's more likely than not. Just a little heavier on one side.
+[dry] So picture a scale. In one room it has to hit the table. In the other room, it only has to tip.
+[plain] Same facts. Same people. Different question. That's not a loophole. Somebody thought hard about that.
+
+= Not Guilty Doesn't Mean Innocent | brief
+where: What a verdict says
+source: U.S. District Court of Utah, glossary of terms | https://www.utd.uscourts.gov/node/165
+exhibit: Acquittal | Not proved guilty beyond a reasonable doubt | It doesn't say: innocent | gavel
+[plain] On this show you get to vote guilty or innocent, because it's a puppet show, and I like it simple.
+[stern] A real jury doesn't get to say innocent. Did you know that? It's not on the form.
+* exhibit
+[plain screen] They say guilty, or not guilty. And not guilty means one thing. It wasn't proved. Not beyond a reasonable doubt.
+[plain] They might think he did it. They might be pretty sure he did it. But pretty sure isn't the job.
+[tender] It bothers people. It used to bother me. And then I thought, suppose it was me in that chair, and I hadn't done it, and I couldn't explain. I'd want them to need more than pretty sure.
+
+= Why Hearsay Gets Thrown Out | brief
+where: Hearsay
+source: U.S. District Court, Northern District of Oklahoma, common words and phrases | https://www.oknd.uscourts.gov/common-wordsphrases
+exhibit: Hearsay | She told me that he told her | Usually not allowed. There are exceptions | ear
+[plain] You've seen it on television. Somebody jumps up and yells, hearsay!
+* exhibit
+[plain screen] Here's what it is. A witness gets up and says something they didn't see, and they didn't hear it happen. Somebody told them about it.
+[dry] My neighbor says his cousin saw you do it. All right. Where's the cousin?
+[stern] That's the trouble. You can't ask the neighbor any questions. He wasn't there! The person you want to ask isn't in the room.
+[plain] So it usually stays out. There's a long list of exceptions, and lawyers spend a whole semester on it, and they come out looking older.
+[whisper lean] It's not a bad rule for the rest of your life, either. Before you get mad about something... where's the cousin?
+
+= The Two Juries | brief
+where: Grand jury and petit jury
+source: U.S. District Court, Northern District of Oklahoma, common words and phrases | https://www.oknd.uscourts.gov/common-wordsphrases
+exhibit: Two juries | Grand: 16 to 23 people. Petit: the one on television. | It's French. It means size | chairs
+[plain] There's two kinds of jury, and one of them's grand. It isn't any nicer. The chairs are the same.
+* exhibit
+[plain screen] In the federal courts, a grand jury's sixteen to twenty-three people. Prosecutors show them evidence, and they decide if there's enough to charge somebody.
+[plain] That's all. They don't decide if he did it. They decide if it's worth asking.
+[plain screen] Then there's the one you know. They sit through the trial, and they give the verdict. And its real name is the petit jury. It means the little one.
+[dry] So if you get a letter in the mail for petit jury duty, don't be insulted. It's French.
+
+= Don't Sign the Joke | brief
+where: When a joke is a contract
+source: Lucy v. Zehmer, 196 Va. 493 (1954) | https://courses.lumenlearning.com/clinton-buslegalenv/chapter/8-4-cases/
+exhibit: The test | Not what you meant. What it looked like you meant. | Lucy v. Zehmer, 1954 | pen
+[plain] I get asked, judge, if I was only kidding, does it count?
+[plain] There's an old Virginia case about two men and a farm. One of them wrote up a sale on the back of a restaurant check. He said it was a joke. The court made him sell.
+* exhibit
+[stern screen] Because courts generally don't look inside your head. They look at what you said, and what you did, and what a reasonable person would've made of it.
+[dry] If you're smiling on the inside, nobody can enter that into evidence.
+[plain] And that cuts both ways. If it's plainly a joke, if it's a fighter jet for soda points, they'll see that too.
+[stern] Every situation's different, and I'm a puppet. If it's a real contract, ask a real lawyer. They've got legs.
+
+= The First Thing a Jury Does | brief
+where: Inside the jury room
+source: Missouri Courts, glossary for jurors | https://www.courts.mo.gov/page.jsp?id=1007
+exhibit: Deliberations | First job: pick a foreperson | Then everybody talks | door
+[plain] What happens when the jury goes into that room and they shut the door?
+* exhibit
+[plain screen] The first thing they do is pick somebody to run it. The foreperson. It's the first vote they take, and there's always one fellow who's been hoping for it since Monday.
+[plain] And then they talk. That's all it is. People who've never met, and they'd never have had dinner together, sitting around a table, talking about what's true.
+[dry] There's no experts in there. There's a bus driver, and a dentist, and somebody's aunt.
+[tender] I complain about juries. It's most of my act. But I'll tell you something. If I were in trouble, I'd take the aunt.

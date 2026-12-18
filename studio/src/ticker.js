@@ -1,0 +1,3 @@
+// This show has no ticker. What comes from the server here is the jury's count, who's being asked, and the clerk's notes.
+import { LIVE } from './show.js'
+export const ticker = () => {}, tickerReset = () => { LIVE.vote = LIVE.asking = null; LIVE.notes = [] }, feedTicker = d => { LIVE.vote = d.vote || null; LIVE.asking = d.asking || null; LIVE.line = d.line || 0; LIVE.chat = d.chat; for (const n of d.notes || []) { const k = n.name + n.at; if (!LIVE.seen.has(k)) { LIVE.seen.add(k); LIVE.notes.push({ ...n, t: performance.now() / 1000 }); if (LIVE.notes.length > 6) LIVE.notes.shift() } } if (LIVE.seen.size > 400) LIVE.seen.clear() }

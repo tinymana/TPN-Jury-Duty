@@ -1,0 +1,224 @@
+# You Be the Jury. Real cases, checked against the court's own words or an official source. Don't add one without a source.
+
+= The Pepsi Jet | real
+caption: Leonard v. Pepsico
+court: Federal court, New York, 1999
+source: Leonard v. Pepsico, 88 F. Supp. 2d 116 (S.D.N.Y. 1999) | https://law.justia.com/cases/federal/district-courts/FSupp2/88/116/2579076
+exhibit: From the commercial | Harrier fighter. 7,000,000 Pepsi Points. | The commercial that started it | jet
+ask: If you think Pepsi owes the man a jet, type guilty. If you think it was a joke, type innocent.
+guilty: Pay up. One jet
+innocent: It was obviously a joke
+verdict: innocent
+sentence: The court ruled for Pepsi. No jet.
+[plain] This one's real. In the nineties, Pepsi ran a commercial. Collect points, get a T-shirt. Collect more points, get a jacket.
+* exhibit
+[plain screen] And at the end, a kid lands at his school in a Harrier fighter jet, and the screen says, seven million Pepsi Points.
+[dry] Most people laughed. A man named John Leonard read the rules.
+[plain] The rules said you could buy points for ten cents each. So he sent Pepsi fifteen points and a check for seven hundred thousand, eight dollars and fifty cents. And he asked for his jet.
+[whisper] It was worth millions.
+--- verdict
+[plain] The judge was Kimba Wood. She had to explain, in writing, in a federal opinion, why a commercial with a teenager parking a fighter jet at school was funny.
+[dry] She ruled that no objective person could reasonably have thought Pepsi was really offering one. Pepsi won, and the appeals court agreed.
+[laugh] And Pepsi kept the commercial. They just changed the price to seven hundred million points.
+
+= The Farm on the Restaurant Check | real
+caption: Lucy v. Zehmer
+court: Supreme Court of Appeals of Virginia, 1954
+source: Lucy v. Zehmer, 196 Va. 493 (1954) | https://courses.lumenlearning.com/clinton-buslegalenv/chapter/8-4-cases/
+exhibit: Written on the back of a restaurant check | We hereby agree to sell to W. O. Lucy the Ferguson Farm complete for $50,000.00 | Signed by both owners | check
+ask: If you think a deal's a deal, type guilty. If you think it was just a joke, type innocent.
+guilty: A deal's a deal
+innocent: They were joking
+verdict: guilty
+sentence: The court ruled for Lucy. They had to sell the farm.
+[plain] Also real. Virginia, five days before Christmas, 1952. Two men are in a restaurant with a bottle of whiskey.
+[plain] One of them, Lucy, has wanted the other one's farm for years. Tonight he says, I bet you wouldn't take fifty thousand dollars for it.
+* exhibit
+[stern screen] And Zehmer turns over a restaurant check, and he writes it down. We hereby agree to sell. He signs it. His wife signs it.
+[dry] Then Lucy says he'll be back with the money, and Zehmer says, wait a minute. I was kidding.
+[plain] He says it was a bluff. Two men, drinking, talking big.
+--- verdict
+[stern] He lost. The court said it doesn't matter what's going on in the back of your head. It matters what a reasonable person would think you meant.
+[plain] And he'd written it twice. The first draft said I, so he tore it up and wrote we. That's not a joke. That's editing!
+[dry gavel] If you're going to make a joke, don't have it signed by both parties.
+
+= The Seventy-Third Home Run | real
+caption: Popov v. Hayashi
+court: Superior Court, San Francisco, 2002
+source: Popov v. Hayashi (Cal. Super. Ct. 2002), decision hosted by UC Berkeley | https://projects.journalism.berkeley.edu/scramble/judge_decision.pdf
+exhibit: The ball | Barry Bonds. Home run number 73. October 7, 2001. | Two men said it was theirs | ball
+ask: If you think it belongs to the first man who got a glove on it, type guilty. If it belongs to the man who walked away with it, type innocent.
+guilty: The first glove, Popov
+innocent: The man holding it, Hayashi
+verdict: split
+sentence: Sell the ball. Split the money.
+[plain] Real case. October seventh, 2001. Barry Bonds hits his seventy-third home run, and the most valuable baseball in the world goes into the stands.
+* exhibit
+[plain screen] A man named Alex Popov gets his glove on it. For a moment. Then the crowd comes down on him like a piano.
+[plain] And when everybody gets up, the ball's in the hand of a man named Patrick Hayashi. He didn't knock anybody down. He found it on the ground.
+[dry] So they did what any two grown men would do about a baseball. They went to trial.
+--- verdict
+[plain] The judge said neither one of them did anything wrong, and neither one of them could prove it was his. So he gave it to both of them.
+[plain] Sell the ball, and divide the money equally. It went for four hundred and fifty thousand dollars at auction.
+[dry] And one of the lawyers said he was owed more than the ball brought in. I'd like everybody to think about that the next time they say, I'll see you in court.
+
+= The Haunted House | real
+caption: Stambovsky v. Ackley
+court: New York Appellate Division, 1991
+source: Stambovsky v. Ackley, 169 A.D.2d 254 (N.Y. App. Div. 1991) | https://law.justia.com/cases/new-york/appellate-division-first-department/1991/169-a-d-2d-254-572-n-y-s-2d-672.html
+exhibit: The court wrote | As a matter of law, the house is haunted. | 169 A.D.2d 254 | house
+ask: If you think the seller should've mentioned the ghosts, type guilty. If it's buyer beware, type innocent.
+guilty: Should've mentioned the ghosts
+innocent: Buyer beware
+verdict: guilty
+sentence: The court sided with the buyer. He could fight to cancel the deal.
+[plain] This is a real case, and I've read it more than once, for pleasure.
+[plain] A man agrees to buy a big old Victorian house in Nyack, New York. Then he finds out it's famous. For ghosts.
+[disbelief] The owner had told a national magazine about them. She'd told the newspaper. It was on a walking tour!
+[dry] She hadn't told him. And in New York, back then, the rule was mostly, you should've asked.
+[whisper lean] Who asks?
+--- verdict
+* exhibit
+[grand screen] And the appeals court said this. As a matter of law, the house is haunted.
+[plain] They didn't say ghosts are real. They said she'd told the whole world they were, so she couldn't stand in court and say they weren't. And no home inspector's going to find them for you.
+[laugh] I've been on the bench a long time, and nobody's ever let me write a sentence that good.
+
+= Is a Tomato a Vegetable? | real
+caption: Nix v. Hedden
+court: Supreme Court of the United States, 1893
+source: Nix v. Hedden, 149 U.S. 304 (1893) | https://supreme.justia.com/cases/federal/us/149/304/case.html
+exhibit: The evidence | One tomato | Fruits came in free. Vegetables paid a tax. | tomato
+ask: If you think it's a vegetable and the man owes the tax, type guilty. If it's a fruit, type innocent.
+guilty: Vegetable. Pay the tax
+innocent: Fruit. Let it go
+verdict: guilty
+sentence: The Supreme Court ruled it a vegetable.
+[plain] The Supreme Court of the United States. The highest court in the land. Nine of the finest legal minds in the country. And a tomato.
+* exhibit
+[plain screen] In the eighteen eighties there was an import tax on vegetables, and none on fruit. A family named Nix brought tomatoes in through the port of New York, and the collector charged them for vegetables.
+[dry] So they sued. They brought dictionaries. They read the dictionary out loud, to a court, about tomatoes.
+[plain] And science was on their side. A tomato's got seeds in it. To a botanist, it's a fruit.
+--- verdict
+[stern] Vegetable! Unanimous. The court said never mind the botanist. In plain speech, people call it a vegetable, and they eat it with dinner. Not with dessert.
+[plain] And that's a real lesson in how law works. A word in a law usually means what ordinary people mean by it.
+[dry] So the next time somebody at a party says, technically it's a fruit, you may tell them the Supreme Court would like a word.
+
+= The Man Who Sued Satan | real
+caption: Mayo v. Satan and His Staff
+court: Federal court, Pennsylvania, 1971
+source: United States ex rel. Mayo v. Satan and His Staff, 54 F.R.D. 282 (W.D. Pa. 1971) | https://en.wikisource.org/wiki/United_States_ex_rel._Gerald_Mayo_v._Satan_and_His_Staff
+exhibit: The defendant | Satan and His Staff | Misc. No. 5357. A real docket number | fire
+ask: If you think the case should go ahead, type guilty. If you think it should be thrown out, type innocent.
+guilty: Let him sue
+innocent: Throw it out
+verdict: innocent
+sentence: Request denied. Nobody could say where to deliver the papers.
+[plain] Pennsylvania, 1971. A man named Gerald Mayo goes to federal court, and he files a lawsuit against Satan.
+* exhibit
+[dry screen] And his staff.
+[plain] He says Satan's caused him misery, put obstacles in his path, and brought about his downfall. He'd like to sue without paying the fee.
+[disbelief] And a judge had to write an answer! That's the job! Somebody hands you that, and you have to say something!
+--- verdict
+[plain] The judge was very polite. He said it wasn't clear the court had any power over the defendant. He doesn't seem to live in the district.
+[dry] And he said the plaintiff hadn't included directions for the U.S. Marshal, on how to serve the papers.
+[laugh] That's what sank it. You can sue anybody you like. But you've got to have an address.
+
+= The Talking Cat | real
+caption: Miles v. City Council of Augusta
+court: U.S. Court of Appeals, Eleventh Circuit, 1983
+source: Miles v. City Council of Augusta, 710 F.2d 1542 (11th Cir. 1983) | https://law.justia.com/cases/federal/appellate-courts/F2/710/1542/40946/
+exhibit: The witness | Blackie the Talking Cat | Said: I love you. Said: I want my mama | cat
+ask: If you think the cat needs a business license, type guilty. If not, type innocent.
+guilty: Get the license
+innocent: Let the cat talk
+verdict: guilty
+sentence: The city won. License required.
+[plain] Augusta, Georgia. 1981. Carl and Elaine Miles have a cat named Blackie, and Blackie talks.
+* exhibit
+[dry screen] He says, I love you. He says, I want my mama. People on the street give them money for it.
+[plain] And the city says, that's a business. You need a license. The Mileses say the law doesn't mention talking cats, and what about free speech?
+[stern] That went to federal court. Then it went to federal appeals court.
+--- verdict
+[plain] The city won. It's a business if you make your living at it, cat or no cat.
+[grand] But the judges looked at whether the cat had rights of his own, and they said nobody needed to argue that on his behalf. They wrote, Blackie can clearly speak for himself.
+[laugh] That's in a federal opinion. There's law students who have to read that.
+
+= Are the X-Men Human? | real
+caption: Toy Biz v. United States
+court: U.S. Court of International Trade, 2003
+source: Toy Biz v. United States, Slip Op. 03-2 (Ct. Int'l Trade 2003) | https://www.cit.uscourts.gov/sites/cit/files/slip-op%2003-2.pdf
+exhibit: The tariff schedule | Dolls: 12 percent. Toys: 6.8 percent. | A doll has to be human | figure
+ask: If you think they're human, so they're dolls, type guilty. If they're something else, type innocent.
+guilty: Human. They're dolls
+innocent: Not human. They're toys
+verdict: innocent
+sentence: Not human. Lower tax.
+[plain] This one's about action figures, and it took years.
+* exhibit
+[plain screen] When you brought a doll into the country, the tax was twelve percent. A toy was six point eight. And the difference was, a doll looks like a human being.
+[dry] So a company called Toy Biz, that made the Marvel figures, went to court to prove that the X-Men aren't human.
+[disbelief] Their whole story's about how they are! They've been saying so since the sixties! They've got a speech!
+--- verdict
+[plain] The judge went through them, figure by figure. Claws. Robotic eyes. One of them's blue.
+[plain] And she ruled they represent something other than human beings. Toys. Lower tax.
+[whisper] So the people who owned the X-Men won in court by agreeing with the villains.
+
+= What Is Chicken? | real
+caption: Frigaliment v. B.N.S. International
+court: Federal court, New York, 1960
+source: Frigaliment Importing v. B.N.S. Int'l Sales, 190 F. Supp. 116 (S.D.N.Y. 1960) | https://law.justia.com/cases/federal/district-courts/FSupp/190/116/1622834/
+exhibit: First line of the opinion | The issue is, what is chicken? | Judge Henry Friendly | chicken
+ask: If you think the seller cheated them, type guilty. If chicken means chicken, type innocent.
+guilty: They sent the wrong chicken
+innocent: Chicken is chicken
+verdict: innocent
+sentence: The seller won. It was chicken.
+[plain] A Swiss company orders chicken from New York. A lot of chicken. The contract says, chicken.
+[plain] They're expecting young ones, for frying. The boat comes in, and it's full of old birds. Stewing birds. Birds with a past.
+[stern] The buyer says, that's not chicken. The seller says, what would you call it?
+* exhibit
+[grand screen] So it goes to one of the great judges of his day, and he begins his opinion with, the issue is, what is chicken?
+--- verdict
+[plain] He looked at the dictionary. He looked at the trade. He looked at what the Department of Agriculture says. And he decided the word can mean either one.
+[stern] And if you want the word to mean the special thing in your head, it's on you to prove it. They couldn't. The seller won.
+[dry] You want a young bird, you write down young bird. Say what you mean. It's cheaper.
+
+= Is a Burrito a Sandwich? | real
+caption: White City Shopping Center v. PR Restaurants
+court: Superior Court, Massachusetts, 2006
+source: Law Library of Congress, and Syracuse Law Review on both rulings | https://blogs.loc.gov/law/2024/05/as-a-matter-of-law-is-a-taco-a-sandwich/
+exhibit: The lease | No other restaurant that mainly sells sandwiches | Signed with a Panera. Then came a Qdoba | burrito
+ask: If you think a burrito's a sandwich, type guilty. If it isn't, type innocent.
+guilty: Sandwich
+innocent: Not a sandwich
+verdict: innocent
+sentence: Massachusetts: not a sandwich. Indiana: hold my tortilla.
+[plain] A shopping center in Massachusetts. There's a Panera in it, and the lease says the landlord can't bring in another sandwich shop.
+* exhibit
+[plain screen] Then the landlord rents to a Qdoba. They sell burritos. And Panera says, that's a sandwich!
+[stern] So a judge has to decide. It's got bread. Sort of bread. It's got filling. You eat it with your hands, and it falls on your shirt.
+[dry] People have ended friendships over less.
+--- verdict
+[plain] Not a sandwich. The judge used the dictionary and his own common sense, and he said nobody calls a burrito a sandwich.
+[grand] That was 2006. But in 2024, in Fort Wayne, Indiana, another judge got a zoning case about a taco shop. And he ruled that tacos and burritos are Mexican-style sandwiches.
+[laugh] So it depends what state you're standing in. I'm not joking. It's the law. It's beautiful.
+
+= Cake or Cookie? | real
+caption: United Biscuits v. Customs and Excise
+court: VAT Tribunal, United Kingdom, 1991
+source: HM Revenue and Customs manual VFOOD6260 | https://www.gov.uk/hmrc-internal-manuals/vat-food/vfood6260
+exhibit: The evidence | One Jaffa Cake | Sponge, orange jelly, chocolate | cake
+ask: If you think it's a biscuit, so they owe the tax, type guilty. If it's a cake, type innocent.
+guilty: Biscuit. Pay the tax
+innocent: Cake. Leave it alone
+verdict: innocent
+sentence: Cake. No tax.
+[plain] England, 1991. There's a thing called a Jaffa Cake. It's the size of a cookie, it's sold next to the cookies, and it's got chocolate on it.
+* exhibit
+[plain screen] Over there, a chocolate-covered biscuit gets taxed as a treat. A cake doesn't. So the tax man said, biscuit.
+[stern] And the company said, it's called a cake! It's in the name! And they went to a tribunal, to settle what a cake is.
+[dry] Somebody's mother sent him to law school for this.
+--- verdict
+[plain] Cake! And here's the part I love. One of the things they looked at was how it goes stale.
+[plain] A biscuit goes soft. A cake goes hard. A Jaffa Cake goes hard.
+[grand] That's evidence! That's beautiful evidence! You could do it at home!
