@@ -74,7 +74,7 @@ def want():
     for s in segs:
         for l in all_lines(s):
             if spoken(l) and (n := voice.best(l)) not in seen: seen.add(n); L.append(l)
-    booth.want(L)
+    kept = {r["id"] for r in mem.segments()}; booth.want(L, {voice.name(l) for q in QUEUE if q["seg"].get("id") not in kept for l in all_lines(q["seg"]) if spoken(l)})
 
 
 def moment(air, do):
@@ -179,7 +179,7 @@ def writing_loop():
                 if seg: seg["question"] = q["n"]; mem.do("UPDATE questions SET status='made' WHERE n=?", q["n"]); insert(seg)
                 else: mem.do("UPDATE questions SET status='rejected', why='no good answer could be checked' WHERE n=?", q["n"])
             elif req: r = dict(req[0]); seg = attempt(lambda: P.write(r["kind"], r["topic"]), script.KINDS[r["kind"]]); mem.do("UPDATE requests SET status=? WHERE n=?", "made" if seg else "failed", r["n"]); seg and (mem.add(seg, "claude"), insert(seg))
-            elif mem.spent()[1] < S["new_segments_per_day"] and S["mode"] != "emergency" and unseen() + (0 if SILENT or not booth.q else 8) < S["buffer_minutes"]:
+            elif mem.spent()[1] < S["new_segments_per_day"] and S["mode"] != "emergency" and (SILENT or len(booth.q) < 60) and unseen() + (0 if SILENT or not booth.q else 8) < S["buffer_minutes"]:
                 k, t = P.choose(); seg = attempt(lambda: P.write(k, t), script.KINDS[k]); seg and (mem.add(seg, "claude"), want())
                 if not seg: wait = 60
             writer.STATE["note"] = ""

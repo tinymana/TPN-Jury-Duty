@@ -80,24 +80,44 @@ def length(n):
     return _len[n]
 
 
+HOLD = os.environ.get("TPN_HOLD", "")
+def held():
+    """The TPN Control Center keeps this file fresh while the stream needs the graphics card to draw the show that's on.
+    Until it stops, only lines that can't wait are recorded, such as a score that has just come in. Everything else waits for a break."""
+    try: return bool(HOLD) and time.time() - os.path.getmtime(HOLD) < 30
+    except OSError: return False
+
+
 class Booth:
     """One worker at a time. It starts when there is something to record and leaves when there isn't."""
-    def __init__(s): s.q, s.bad, s.state, s.proc, s.lock = collections.OrderedDict(), collections.Counter(), "idle", None, threading.Lock(); threading.Thread(target=s.run, daemon=True).start()
+    def __init__(s): s.hot, s.rush = set(), set(); s.q, s.bad, s.state, s.proc, s.lock = collections.OrderedDict(), collections.Counter(), "idle", None, threading.Lock(); threading.Thread(target=s.run, daemon=True).start()
 
-    def want(s, lines):
+    def want(s, lines, hot=()):
+        """hot: the names of lines that were written just now and air soon."""
         with s.lock:
+            s.hot = set(hot)
             s.q = collections.OrderedDict((name(l), l) for l in lines if length(name(l)) is None and s.bad[name(l)] < 3)
     def now(s, lines):
         """Straight to the front: something has just happened."""
         with s.lock:
+            s.rush.update(map(name, lines))
             for l in reversed([l for l in lines if length(name(l)) is None]): s.q[name(l)] = {**l, "live": True}; s.q.move_to_end(name(l), last=False)
 
     def gave_up(s, l): return s.bad[name(l)] >= 3
 
+    def next(s):
+        """The next line to record, or (None, None)."""
+        with s.lock:
+            for n, l in s.q.items():
+                if n in s.rush or n in s.hot or not held(): return n, l
+            return None, None
+
     def run(s):
         while True:
             try:
-                if s.q: s.online() if eleven() and left() > 0 else s.work()
+                if s.q and eleven() and left() > 0: s.online()
+                elif s.next()[0]: s.work()
+                elif s.q: s.state = f"waiting for a break in the stream, {len(s.q)} lines to go"
             except Exception as e: s.state = f"The voices stopped: {e}"; print("voice:", e, flush=True); time.sleep(60)
             time.sleep(1)
 
@@ -126,10 +146,12 @@ class Booth:
                 if x.startswith("TPN:"): return json.loads(x[4:])
             raise RuntimeError("the voice maker closed. See voice.txt in showdata")
         try:
-            hear(); idle = time.time()
+            hear(); idle, rushed = time.time(), False
             while time.time() - idle < IDLE:
-                with s.lock: n, l = next(iter(s.q.items()), (None, None))
-                if not n: s.state = "all recorded"; time.sleep(1); continue
+                n, l = s.next()
+                if not n and held() and time.time() - idle > (IDLE if rushed else 3): break          # on hold: leave, and free the graphics card
+                rushed = rushed or n in s.rush
+                if not n: s.state = f"waiting for a break in the stream, {len(s.q)} lines to go" if s.q else "all recorded"; time.sleep(1); continue
                 if length(name(l, True)) is not None:                                        # it's already been made here
                     with s.lock: s.q.pop(n, None)
                     continue
