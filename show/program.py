@@ -5,7 +5,7 @@ H = "grudge"; script.WHO = (H, "do"); script.LOOKS = ("cam", "screen", "gavel", 
 script.KINDS.update(opening="Jury Duty", welcome="Court Is in Session", verdict="The Verdict", hearing="Chat Court", cross="Chat Court", jury="Chat Court", stall="Chat Court", invite="File a Case", bye="Adjourned", **docket.KINDS)
 script.CUES.update(vote=0., close=.4, tally=.8, over=1.5, ask=0., rest=0.); script.PANELS.update(exhibit=lambda r: {"rows": r}, sentence=lambda r: {"rows": r}, how=lambda r: {"rows": r}, complaint=lambda r: {"rows": r})
 script.SAY[:] = [(r"!case\b", "exclamation point, case"), (r"\bU\.S\.", "U S"), (r"\bv\.", "versus"), (r"\bB\.N\.S\.", "B N S"), (r"\bMr\.", "Mister"), (r"\bMrs\.", "Missus"), (r"\bW\. O\.", "W O"), (r"\ba\.m\.", "A M"), (r"\bX-Men\b", "X-Men"), (r"\bVAT\b", "V A T")]
-GAGS, SETTINGS = {}, {"block_minutes": 28, "cooldown_minutes": 30, "queue_limit": 40, "vote_seconds": 45, "reply_seconds": 75, "live_gap_seconds": 45, "daily_usd": .50, "voice": "auto", "eleven_voice": "", "eleven_model": "eleven_multilingual_v2", "eleven_live_model": "eleven_flash_v2_5", "eleven_chars_per_month": 250000}
+GAGS, SETTINGS = {}, {"block_minutes": 28, "cooldown_minutes": 30, "queue_limit": 40, "vote_seconds": 45, "reply_seconds": 75, "live_gap_seconds": 45, "daily_usd": .50, "voice": "auto", "eleven_voice": "awNsdrEDIL8L4AxHpOe8", "eleven_model": "eleven_multilingual_v2", "eleven_live_model": "eleven_flash_v2_5", "eleven_chars_per_month": 250000}
 LIVE = ("hearing", "cross", "jury", "stall"); LOUNGE = ("law", "brief", "story", "letter"); c = script.cue
 
 

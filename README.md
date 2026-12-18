@@ -32,7 +32,7 @@ All three are optional, and they stay on the PC.
 | Claude | Asks questions about the viewer's own story and writes a verdict for it. Stops at $0.50 a day | Uses his standard questions and verdicts |
 | ElevenLabs | Records his voice, with lips that close on the right letters. Stops at the monthly limit in `settings.json` | The free voice maker on the PC copies the same voice |
 
-For ElevenLabs, put his voice's id in `settings.json` as `eleven_voice`.
+His voice is already chosen, so ElevenLabs only needs the key. It has to come from the same ElevenLabs account the voice is saved in.
 
 ## How a live case goes
 

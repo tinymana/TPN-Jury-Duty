@@ -21,7 +21,7 @@ DEFAULT = {
     "live_gap_seconds": 45,         # between one hearing and the next
     "chat_channel": "https://www.youtube.com/@watchtpn",
     "voice": "auto",                # auto: ElevenLabs when there's a key, otherwise the free voice maker on this PC. chatterbox: always the free one
-    "eleven_voice": "",             # his voice in your ElevenLabs library
+    "eleven_voice": "awNsdrEDIL8L4AxHpOe8",             # his voice in your ElevenLabs library
     "eleven_model": "eleven_multilingual_v2", "eleven_live_model": "eleven_flash_v2_5",
     "eleven_chars_per_month": 250000,      # the most ElevenLabs credits to use in a month. After that the free voice maker takes over
     "demo": False,
